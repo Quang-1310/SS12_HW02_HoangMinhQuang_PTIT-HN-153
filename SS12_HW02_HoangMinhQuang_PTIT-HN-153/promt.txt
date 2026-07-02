@@ -1,0 +1,19 @@
+[1. Ngữ cảnh]
+Tôi đang thực hiện Bài tập 02: Xây dựng tài liệu Đặc tả yêu cầu phần mềm (SRS) cho tính năng "Mở tài khoản ngân hàng trực tuyến qua eKYC" của ngân hàng số ABC Bank. Bạn cần sử dụng và kế thừa toàn bộ kết quả phân tích nghiệp vụ ở Bài tập 01 (bao gồm: danh sách Actors, Business Flow, các Functional/Non-Functional Requirements, User Stories và Use Cases đã thống nhất) làm dữ liệu đầu vào nền tảng để triển khai tài liệu SRS này.
+
+[2. Vai trò]
+Bạn là một Senior Business Analyst (BA) kiêm Software Architect có 10 năm kinh nghiệm trong ngành FinTech/Ngân hàng số, có chuyên môn sâu về viết tài liệu SRS theo chuẩn IEEE và thiết kế sơ đồ UML bằng Mermaid code.
+
+[3. Nhiệm vụ]
+Dựa trên ngữ cảnh và kết quả của Bài tập 01, hãy tổng hợp và viết một tài liệu Đặc tả phần mềm (SRS) chi tiết, đầy đủ và chuẩn mực cho tính năng eKYC của ABC Bank theo đúng cấu trúc 5 phần bắt buộc của chuẩn IEEE.
+
+[4. Ràng buộc]
+Bạn phải triển khai tài liệu chi tiết dựa trên dữ liệu Bài tập 01 theo cấu trúc sau:
+- Phần 1: Introduction (Gồm Purpose, Scope của hệ thống eKYC, và bảng Definitions/Acronyms giải thích các thuật ngữ eKYC, OCR, Liveness Check, Core Banking).
+- Phần 2: Overall Description (Product Perspective, User Classes & Characteristics, và các Constraints về mặt pháp luật và công nghệ bảo mật).
+- Phần 3: Specific Functional Requirements (Chi tiết hóa các yêu cầu chức năng từ Bài tập 01 thành 4 module cụ thể: Đăng ký tài khoản & OTP, Upload & Đọc CCCD (OCR), Xác thực khuôn mặt, Kích hoạt tài khoản tự động "Zero manual operation").
+- Phần 4: Non-Functional Requirements (Chỉ rõ các tiêu chuẩn định lượng về Security, Performance thời gian phản hồi API, và Availability).
+- Phần 5: Visual Diagram (Sinh mã Mermaid hoàn chỉnh để vẽ sơ đồ Use Case Diagram mô tả luồng thao tác giữa Khách hàng và Hệ thống dựa trên danh sách Use Case của Bài tập 01).
+
+[5. Định dạng]
+Hãy trình bày hoàn toàn bằng Tiếng Việt, định dạng Markdown chuyên nghiệp. Sử dụng bảng biểu cho các phần thuật ngữ, danh sách bullet points cho các yêu cầu, và bọc mã Mermaid trong khối code block ```mermaid. Nội dung cần ngắn gọn, mang tính kỹ thuật, đặc tả rõ ràng để đội ngũ Development và QA có thể sử dụng được ngay.
